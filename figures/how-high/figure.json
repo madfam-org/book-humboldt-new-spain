@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "how-high",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/262",
+  "minHeightPx": 426,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "what": {
+      "type": "enum",
+      "values": [
+        "plains",
+        "peaks"
+      ],
+      "default": "plains"
+    }
+  },
+  "plates": [
+    {
+      "id": "plains",
+      "label": {
+        "en": "Ten plains and their height above the sea, in metres: A, Berne; B, Castile; C, Auvergne; D, the desert of Cobi; E, the south of Africa; then those of Spanish America, Mexico in red.",
+        "es-MX": "Diez llanuras y su altura sobre el mar, en metros: A, Berna; B, Castilla; C, Auvernia; D, el desierto de Cobi; E, el sur de África; luego las de la América española, México en rojo."
+      },
+      "params": {},
+      "file": "plates/plains.svg",
+      "format": "svg"
+    },
+    {
+      "id": "summits",
+      "label": {
+        "en": "Seven summits: A, Tenerife; B, Perote; C, the Alps; D, Iztaccíhuatl; E, Orizaba; F, Popocatépetl; G, St. Elias. The dashed line is the plain of Mexico.",
+        "es-MX": "Siete cumbres: A, Tenerife; B, Perote; C, los Alpes; D, Iztaccíhuatl; E, Orizaba; F, Popocatépetl; G, San Elías. La línea cortada es el llano de México."
+      },
+      "params": {
+        "what": "peaks"
+      },
+      "file": "plates/summits.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two charts of heights above the sea. In the first, ten plains stand as columns, from the canton of Berne at 400 to 600 metres to Antisana near Quito at 4100. The plain of Mexico is in red, plains of Spanish America in green, the others in blue. In the second, seven summits stand as triangles, from the peak of Tenerife to Mount St. Elias, with a dashed line at the height of the plain of Mexico. The height of Tenerife is found from the text, which says that Antisana is 389 metres higher.",
+      "es-MX": "Dos gráficas de alturas sobre el mar. En la primera, diez llanuras son columnas, desde el cantón de Berna, a 400 o 600 metros, hasta Antisana, cerca de Quito, a 4100. El llano de México está en rojo, otros llanos de la América española en verde y los demás en azul. En la segunda, siete cumbres son triángulos, desde el pico de Tenerife hasta el monte San Elías, con una línea cortada a la altura del llano de México. La altura del Tenerife sale del texto, que dice que Antisana es 389 metros más alta."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

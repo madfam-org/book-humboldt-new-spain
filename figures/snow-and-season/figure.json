@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "snow-and-season",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "month": {
+      "type": "number",
+      "min": 1,
+      "max": 12,
+      "default": 9,
+      "step": 1
+    },
+    "view": {
+      "type": "enum",
+      "values": [
+        "year",
+        "latitude"
+      ],
+      "default": "year"
+    }
+  },
+  "plates": [
+    {
+      "id": "in-september",
+      "label": {
+        "en": "September: the snow begins at 4500 metres. A, Popocatépetl; B, Orizaba; C, Iztaccíhuatl; D, the Cofre de Perote, which is bare.",
+        "es-MX": "Septiembre: la nieve empieza a 4500 metros. A, Popocatépetl; B, Orizaba; C, Iztaccíhuatl; D, el Cofre de Perote, que está sin nieve."
+      },
+      "params": {},
+      "file": "plates/in-september.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-january",
+      "label": {
+        "en": "January: the snow comes down to 3700 metres, and the Cofre de Perote, D, is white too.",
+        "es-MX": "Enero: la nieve baja hasta 3700 metros, y también el Cofre de Perote, D, está blanco."
+      },
+      "params": {
+        "month": 1
+      },
+      "file": "plates/in-january.svg",
+      "format": "svg"
+    },
+    {
+      "id": "toward-the-pole",
+      "label": {
+        "en": "Where the everlasting snow begins, in metres, at the equator, in Mexico and at 45°.",
+        "es-MX": "Dónde empieza la nieve perpetua, en metros, en el ecuador, en México y a los 45°."
+      },
+      "params": {
+        "view": "latitude"
+      },
+      "file": "plates/toward-the-pole.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Four mountains stand on the plain of Mexico: Popocatépetl A, Orizaba B, Iztaccíhuatl C and the Cofre de Perote D. A dashed line shows how far down the snow lies in the chosen month. In September it is at 4500 metres and three of the mountains are white. In January it is at 3700, and all four are. The text gives only those two months, and the others are filled in. The second view shows the snow line from the equator to 45° of latitude, through the three heights given.",
+      "es-MX": "Cuatro montañas sobre el llano de México: el Popocatépetl A, el Orizaba B, el Iztaccíhuatl C y el Cofre de Perote D. Una línea cortada muestra hasta dónde baja la nieve en el mes elegido. En septiembre está a 4500 metros y tres de las montañas están blancas. En enero está a 3700, y las cuatro lo están. El texto da sólo esos dos meses, y los demás se completaron. La segunda vista muestra el límite de la nieve del ecuador a los 45° de latitud, pasando por las tres alturas que da."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

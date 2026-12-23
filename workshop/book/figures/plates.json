@@ -1,0 +1,72 @@
+{
+ "lands-compared": [
+  "three-countries",
+  "hot-and-cold"
+ ],
+ "new-spain-map": [
+  "length-and-breadth",
+  "three-branches",
+  "on-one-line",
+  "rivers"
+ ],
+ "old-maps": [
+  "as-humboldt-has-it",
+  "the-older-maps"
+ ],
+ "nine-passages": [
+  "panama",
+  "peace-river",
+  "tehuantepec",
+  "nicaragua",
+  "cupica",
+  "st-george"
+ ],
+ "panama-section": [
+  "the-river",
+  "a-strait",
+  "sluices"
+ ],
+ "two-tides": [
+  "one-hour-and-a-half",
+  "high-at-panama",
+  "low-at-panama"
+ ],
+ "current-of-rotation": [
+  "round-the-gulf",
+  "if-the-isthmus-burst"
+ ],
+ "how-high": [
+  "plains",
+  "summits"
+ ],
+ "four-basins": [
+  "all-four"
+ ],
+ "coast-to-coast": [
+  "the-section",
+  "in-the-valley",
+  "at-xalapa",
+  "ten-times",
+  "the-true-shape"
+ ],
+ "climates-by-height": [
+  "temperate",
+  "hot",
+  "cold",
+  "snow"
+ ],
+ "snow-and-season": [
+  "in-september",
+  "in-january",
+  "toward-the-pole"
+ ],
+ "year-of-winds": [
+  "in-march",
+  "in-august"
+ ],
+ "barometer-climb": [
+  "on-the-plain",
+  "by-the-sea",
+  "on-the-summit"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-tides",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "hour": {
+      "type": "number",
+      "min": 0,
+      "max": 24,
+      "default": 1.5,
+      "step": 0.5
+    }
+  },
+  "plates": [
+    {
+      "id": "one-hour-and-a-half",
+      "label": {
+        "en": "The Atlantic, A, and the South Sea, P, an hour and a half after high water at Panama. Below, both through a day, in hours.",
+        "es-MX": "El Atlántico, A, y el mar del Sur, P, hora y media después de la pleamar en Panamá. Abajo, los dos a lo largo de un día, en horas."
+      },
+      "params": {},
+      "file": "plates/one-hour-and-a-half.svg",
+      "format": "svg"
+    },
+    {
+      "id": "high-at-panama",
+      "label": {
+        "en": "High water at Panama: the South Sea stands more than two metres higher.",
+        "es-MX": "Pleamar en Panamá: el mar del Sur está más de dos metros más alto."
+      },
+      "params": {
+        "hour": 0
+      },
+      "file": "plates/high-at-panama.svg",
+      "format": "svg"
+    },
+    {
+      "id": "low-at-panama",
+      "label": {
+        "en": "Six hours later it stands more than two metres lower.",
+        "es-MX": "Seis horas después está más de dos metros más bajo."
+      },
+      "params": {
+        "hour": 6
+      },
+      "file": "plates/low-at-panama.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, two seas with the isthmus between them: the Atlantic, A, at the left and the South Sea, P, at the right. The dotted line is the mean level, the same for both. Below, their levels through a day: a red wave of four and a half metres at Panama and an almost flat green one of a third of a metre at Portobelo. Four times a day they cross. The hour at which the tide of Portobelo comes is chosen for the drawing.",
+      "es-MX": "Arriba, dos mares con el istmo en medio: el Atlántico, A, a la izquierda y el mar del Sur, P, a la derecha. La línea punteada es el nivel medio, igual para los dos. Abajo, sus niveles a lo largo de un día: una onda roja de cuatro metros y medio en Panamá y otra verde, casi plana, de un tercio de metro en Portobelo. Cuatro veces al día se cruzan. La hora de la marea de Portobelo se eligió para el dibujo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

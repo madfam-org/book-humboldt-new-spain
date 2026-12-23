@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "new-spain-map",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/312",
+  "minHeightPx": 486,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "show": {
+      "type": "enum",
+      "values": [
+        "size",
+        "mountains",
+        "fires",
+        "waters"
+      ],
+      "default": "size"
+    }
+  },
+  "plates": [
+    {
+      "id": "length-and-breadth",
+      "label": {
+        "en": "New Spain from 16° to 38°, in leagues. A is Mexico, B is Acapulco, C is Veracruz, and the red line at 23½° is the tropic.",
+        "es-MX": "La Nueva España de 16° a 38°, en leguas. A es México, B es Acapulco, C es Veracruz, y la línea roja a 23½° es el trópico."
+      },
+      "params": {},
+      "file": "plates/length-and-breadth.svg",
+      "format": "svg"
+    },
+    {
+      "id": "three-branches",
+      "label": {
+        "en": "The chain of mountains from Guatemala, A, to Guanajuato, B, and its branches, C, D and E.",
+        "es-MX": "La cadena de montañas desde Guatemala, A, hasta Guanajuato, B, y sus ramales, C, D y E."
+      },
+      "params": {
+        "show": "mountains"
+      },
+      "file": "plates/three-branches.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-one-line",
+      "label": {
+        "en": "Mountains near the parallel of 19°. Those in red have the heights in metres that Humboldt measured.",
+        "es-MX": "Montañas cerca del paralelo de 19°. Las rojas llevan la altura en metros que midió Humboldt."
+      },
+      "params": {
+        "show": "fires"
+      },
+      "file": "plates/on-one-line.svg",
+      "format": "svg"
+    },
+    {
+      "id": "rivers",
+      "label": {
+        "en": "The rivers: A, the Bravo; B, the Colorado; C, the Santiago; D, the Moctezuma; E, the Zacatula; F, the Alvarado and the Coatzacoalcos.",
+        "es-MX": "Los ríos: A, el Bravo; B, el Colorado; C, el Santiago; D, el Moctezuma; E, el Zacatula; F, el Alvarado y el Coatzacoalcos."
+      },
+      "params": {
+        "show": "waters"
+      },
+      "file": "plates/rivers.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map of the land between the 13th and the 42nd degree of latitude, with coasts made of straight lines between known capes. The first view shows the length and the breadth of New Spain, and the tropic, which cuts it in two. The second shows the chain of mountains and its three branches. The third comes nearer, to seven mountains that lie almost on one line. The last shows the rivers and three lakes. The chains and rivers are drawn from the names that the text gives, on today’s map, and are only a sketch.",
+      "es-MX": "Un mapa de la tierra entre los 13 y los 42 grados de latitud, con costas hechas de rectas entre cabos conocidos. La primera vista muestra el largo y el ancho de la Nueva España, y el trópico, que la corta en dos. La segunda muestra la cadena de montañas y sus tres ramales. La tercera se acerca a siete montañas que están casi en una misma línea. La última muestra los ríos y tres lagos. Las cadenas y los ríos se trazaron siguiendo los nombres que da el texto, sobre el mapa de hoy, y son sólo un bosquejo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

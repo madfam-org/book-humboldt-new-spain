@@ -1,0 +1,56 @@
+[
+  {
+    "id": "black-1811",
+    "type": "book",
+    "title": "Political Essay on the Kingdom of New Spain",
+    "author": [
+      {
+        "family": "Humboldt",
+        "given": "Alexander von"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Black",
+        "given": "John"
+      }
+    ],
+    "volume": "1",
+    "publisher": "Longman, Hurst, Rees, Orme, and Brown",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1811
+        ]
+      ]
+    }
+  },
+  {
+    "id": "arnao-1822",
+    "type": "book",
+    "title": "Ensayo político sobre el reino de la Nueva-España",
+    "author": [
+      {
+        "family": "Humboldt",
+        "given": "Alexander von"
+      }
+    ],
+    "translator": [
+      {
+        "family": "González Arnao",
+        "given": "Vicente"
+      }
+    ],
+    "volume": "1",
+    "publisher": "Casa de Rosa",
+    "publisher-place": "Paris",
+    "issued": {
+      "date-parts": [
+        [
+          1822
+        ]
+      ]
+    }
+  }
+]

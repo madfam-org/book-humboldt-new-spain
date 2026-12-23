@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "climates-by-height",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/330",
+  "minHeightPx": 508,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 0,
+      "max": 5000,
+      "default": 1300,
+      "step": 50
+    }
+  },
+  "plates": [
+    {
+      "id": "temperate",
+      "label": {
+        "en": "The slope at 1300 metres, in the temperate land. The bars: A, sugar and the like; B, bananas; C, wheat; D, oaks; E, pines. Heights in metres.",
+        "es-MX": "La ladera a 1300 metros, en tierra templada. Las barras: A, azúcar y otras; B, plátanos; C, trigo; D, robles y encinos; E, pinos. Alturas en metros."
+      },
+      "params": {},
+      "file": "plates/temperate.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hot",
+      "label": {
+        "en": "Near the sea: the hot land, with sugar, A, and bananas, B.",
+        "es-MX": "Cerca del mar: la tierra caliente, con azúcar, A, y plátanos, B."
+      },
+      "params": {
+        "high": 100
+      },
+      "file": "plates/hot.svg",
+      "format": "svg"
+    },
+    {
+      "id": "cold",
+      "label": {
+        "en": "On the plain of Mexico: the cold land, with wheat, C, oaks, D, and pines, E.",
+        "es-MX": "En el llano de México: la tierra fría, con trigo, C, robles y encinos, D, y pinos, E."
+      },
+      "params": {
+        "high": 2300
+      },
+      "file": "plates/cold.svg",
+      "format": "svg"
+    },
+    {
+      "id": "snow",
+      "label": {
+        "en": "Above 4600 metres the snow does not melt.",
+        "es-MX": "Arriba de 4600 metros la nieve no se derrite."
+      },
+      "params": {
+        "high": 4700
+      },
+      "file": "plates/snow.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The slope of a mountain from the sea to the everlasting snow. Its foot is orange, the hot land; a green band between 1200 and 1500 metres is the temperate land; blue, from 2200 metres up, is the cold land; the top is white. At the right, five bars show between which heights grow sugar and the like, A, bananas, B, wheat, C, oaks, D, and pines, E. A traveller climbs the slope, and the bars of the plants at that height darken. The warmth between the heights for which the text gives it is filled in by straight lines.",
+      "es-MX": "La ladera de una montaña desde el mar hasta la nieve perpetua. El pie es naranja, la tierra caliente; una franja verde entre 1200 y 1500 metros es la tierra templada; el azul, de 2200 metros para arriba, es la tierra fría; la punta es blanca. A la derecha, cinco barras muestran entre qué alturas crecen el azúcar y otras plantas de tierra caliente, A, los plátanos, B, el trigo, C, los robles y encinos, D, y los pinos, E. Una persona sube la ladera, y las barras de las plantas de esa altura se oscurecen. El calor entre las alturas para las que el texto lo da se completó con rectas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

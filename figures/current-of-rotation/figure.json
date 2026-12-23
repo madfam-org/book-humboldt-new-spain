@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "current-of-rotation",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/322",
+  "minHeightPx": 544,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "way": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 60,
+      "step": 1
+    },
+    "burst": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "round-the-gulf",
+      "label": {
+        "en": "From the east along South America, A, to the isthmus, B, to Yucatan, C, round the gulf, and out by Florida, D, toward Newfoundland, E.",
+        "es-MX": "Del este, a lo largo de la América del Sur, A, al istmo, B, a Yucatán, C, en torno del golfo, y afuera por la Florida, D, hacia Terranova, E."
+      },
+      "params": {},
+      "file": "plates/round-the-gulf.svg",
+      "format": "svg"
+    },
+    {
+      "id": "if-the-isthmus-burst",
+      "label": {
+        "en": "If the isthmus, B, were burst, the current would go on into the South Sea.",
+        "es-MX": "Si se rompiera el istmo, B, la corriente seguiría hacia el mar del Sur."
+      },
+      "params": {
+        "burst": true,
+        "way": 90
+      },
+      "file": "plates/if-the-isthmus-burst.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map from the mouth of the Orinoco to Newfoundland. A blue band shows the way of the current: from the east along South America, A, to the isthmus, B; north past Yucatan, C; round the gulf; out by Florida, D; and away past Newfoundland, E. A red fruit drifts on it. If the isthmus is burst, the band goes straight through it into the South Sea, and the old way is only dotted. The way is a sketch from the words of the text.",
+      "es-MX": "Un mapa de la boca del Orinoco a Terranova. Una banda azul muestra el camino de la corriente: del este, a lo largo de la América del Sur, A, hasta el istmo, B; al norte, pasando Yucatán, C; en torno del golfo; hacia afuera por la Florida, D; y lejos, más allá de Terranova, E. Una fruta roja va en ella. Si se rompe el istmo, la banda lo atraviesa derecho hacia el mar del Sur, y el camino antiguo queda punteado. El camino es un bosquejo hecho con las palabras del texto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

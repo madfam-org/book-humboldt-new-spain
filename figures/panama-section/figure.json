@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "panama-section",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 90,
+      "max": 300,
+      "default": 150,
+      "step": 10
+    },
+    "canal": {
+      "type": "enum",
+      "values": [
+        "none",
+        "strait",
+        "steps"
+      ],
+      "default": "none"
+    }
+  },
+  "plates": [
+    {
+      "id": "the-river",
+      "label": {
+        "en": "From the Atlantic, A, the river leads to Cruces, C. Between C and Panama, P, are hills, H, of unknown height. Heights in metres.",
+        "es-MX": "Desde el Atlántico, A, el río lleva a Cruces, C. Entre C y Panamá, P, hay lomas, H, de altura desconocida. Alturas en metros."
+      },
+      "params": {},
+      "file": "plates/the-river.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-strait",
+      "label": {
+        "en": "A canal level with the sea: all that is red must be dug away.",
+        "es-MX": "Un canal al nivel del mar: hay que quitar todo lo rojo."
+      },
+      "params": {
+        "canal": "strait"
+      },
+      "file": "plates/a-strait.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sluices",
+      "label": {
+        "en": "A canal with sluices climbs the hills by steps and comes down on the other side.",
+        "es-MX": "Un canal con esclusas sube las lomas por escalones y baja del otro lado."
+      },
+      "params": {
+        "canal": "steps"
+      },
+      "file": "plates/sluices.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A section of the isthmus. At the left is the Atlantic, A, from which the river Chagre leads up to Cruces, C. Then come the hills, whose highest point is H, and beyond them Panama, P, on the South Sea. The reader chooses how high the hills are, because in 1803 nobody had measured them. One canal is cut level with the sea and needs a deep trench. The other goes up and down by sluices, like stairs. The line of the ground is made up, and heights are drawn many times larger than lengths.",
+      "es-MX": "Un corte del istmo. A la izquierda está el Atlántico, A, desde donde el río Chagre sube hasta Cruces, C. Luego vienen las lomas, cuyo punto más alto es H, y detrás Panamá, P, en el mar del Sur. La altura de las lomas se elige, porque en 1803 nadie las había medido. Un canal se corta al nivel del mar y necesita una zanja muy honda. El otro sube y baja por esclusas, como por escalones. La línea del suelo es inventada, y las alturas se dibujan muchas veces mayores que las distancias."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

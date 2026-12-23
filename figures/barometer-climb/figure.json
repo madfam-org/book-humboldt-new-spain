@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "barometer-climb",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/292",
+  "minHeightPx": 508,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 0,
+      "max": 5400,
+      "default": 2250,
+      "step": 50
+    },
+    "warm": {
+      "type": "number",
+      "min": 0,
+      "max": 30,
+      "default": 20,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "on-the-plain",
+      "label": {
+        "en": "On the plain of Mexico. At the right, the mercury, in millimetres. The dashed line is the height that one finds if one forgets how warm the air is.",
+        "es-MX": "En el llano de México. A la derecha, el mercurio, en milímetros. La línea cortada es la altura que se halla si se olvida lo caliente que está el aire."
+      },
+      "params": {},
+      "file": "plates/on-the-plain.svg",
+      "format": "svg"
+    },
+    {
+      "id": "by-the-sea",
+      "label": {
+        "en": "By the sea the mercury stands at 760 millimetres.",
+        "es-MX": "A la orilla del mar el mercurio marca 760 milímetros."
+      },
+      "params": {
+        "high": 0,
+        "warm": 26
+      },
+      "file": "plates/by-the-sea.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-the-summit",
+      "label": {
+        "en": "As high as Popocatépetl, nearly half of the air lies below.",
+        "es-MX": "A la altura del Popocatépetl, casi la mitad del aire queda abajo."
+      },
+      "params": {
+        "high": 5400,
+        "warm": 10
+      },
+      "file": "plates/on-the-summit.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left a person carries a barometer up a mountain. At the right stands the tube of the instrument, much larger: a column of mercury in it, with a scale in millimetres. The higher one climbs, the less air lies above and the lower the mercury stands. The rule that turns the mercury into metres is that of Laplace in its simplest form, and it needs the mean warmth of the air. The dashed blue line on the mountain shows the height that one would find by reckoning as if the air were at 0°.",
+      "es-MX": "A la izquierda una persona sube una montaña con un barómetro. A la derecha está el tubo del instrumento, mucho más grande: dentro hay una columna de mercurio, con una escala en milímetros. Mientras más se sube, menos aire queda encima y más bajo está el mercurio. La regla que convierte el mercurio en metros es la de Laplace en su forma más sencilla, y necesita el calor medio del aire. La línea azul cortada en la montaña muestra la altura que se hallaría si se calculara como si el aire estuviera a 0°."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

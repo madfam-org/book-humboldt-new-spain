@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "old-maps",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/216",
+  "minHeightPx": 371,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "way": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "as-humboldt-has-it",
+      "label": {
+        "en": "A is Mexico, B is Acapulco and C is Veracruz, where Humboldt placed them. The dotted triangle is that of the older maps.",
+        "es-MX": "A es México, B es Acapulco y C es Veracruz, donde los puso Humboldt. El triángulo punteado es el de los mapas antiguos."
+      },
+      "params": {},
+      "file": "plates/as-humboldt-has-it.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-older-maps",
+      "label": {
+        "en": "The same three towns on the older maps: Veracruz, C, stands in the sea.",
+        "es-MX": "Las mismas tres ciudades en los mapas antiguos: Veracruz, C, queda en el mar."
+      },
+      "params": {
+        "way": 0
+      },
+      "file": "plates/the-older-maps.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map of the south of Mexico with a red triangle: the capital A, Acapulco B and Veracruz C. In Humboldt’s places the corners stand where the towns are. In the places of the older maps, dotted, Veracruz lies more than two degrees too far east, out in the gulf, and Acapulco one degree too far west, so that the two ports are 175 leagues apart instead of 104.",
+      "es-MX": "Un mapa del sur de México con un triángulo rojo: la capital A, Acapulco B y Veracruz C. Con los lugares de Humboldt las esquinas quedan donde están las ciudades. Con los de los mapas antiguos, punteados, Veracruz queda más de dos grados demasiado al este, dentro del golfo, y Acapulco un grado demasiado al oeste, de modo que entre los dos puertos hay 175 leguas en vez de 104."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

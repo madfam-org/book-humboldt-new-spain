@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "lands-compared",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 433,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "show": {
+      "type": "enum",
+      "values": [
+        "beside",
+        "inside"
+      ],
+      "default": "beside"
+    }
+  },
+  "plates": [
+    {
+      "id": "three-countries",
+      "label": {
+        "en": "A, the United States; B, New Spain; C, Spain. Each square is as large as the land it stands for.",
+        "es-MX": "A, Estados Unidos; B, la Nueva España; C, España. Cada cuadrado es tan grande como la tierra que representa."
+      },
+      "params": {},
+      "file": "plates/three-countries.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hot-and-cold",
+      "label": {
+        "en": "New Spain in one square: D is north of the tropic, E and F are south of it, and E is cold because it is high. G is the empire of Montezuma.",
+        "es-MX": "La Nueva España en un cuadrado: D queda al norte del trópico, E y F al sur, y E es fría porque está alta. G es el imperio de Moctezuma."
+      },
+      "params": {
+        "show": "inside"
+      },
+      "file": "plates/hot-and-cold.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three squares that share a corner. The largest is the United States as they were after the cession of Louisiana, the next is New Spain, and the small one is Spain. In the other view a square is New Spain alone. A line, the tropic, cuts it into a temperate part above and a torrid part below, and nearly half of the torrid part, or more, is cold because it is high. A small square at the side is the empire of Montezuma. The numbers are those of each edition, and the two editions differ.",
+      "es-MX": "Tres cuadrados que comparten una esquina. El mayor es Estados Unidos después de la cesión de la Luisiana, el siguiente es la Nueva España y el pequeño es España. En la otra vista un cuadrado es la Nueva España sola. Una línea, el trópico, la corta en una parte templada, arriba, y una tórrida, abajo, y cerca de la mitad de la parte tórrida, o más, es fría porque está alta. Un cuadrado pequeño al lado es el imperio de Moctezuma. Los números son los de cada edición, y las dos ediciones no coinciden."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

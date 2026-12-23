@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "year-of-winds",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/194",
+  "minHeightPx": 344,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "month": {
+      "type": "number",
+      "min": 1,
+      "max": 12,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "in-march",
+      "label": {
+        "en": "The months from 1 to 12. A, north winds in the gulf; B, north-east winds and C, hurricanes on the South Sea; D, rain in the interior. March is marked.",
+        "es-MX": "Los meses del 1 al 12. A, nortes en el golfo; B, nordestes y C, huracanes en el mar del Sur; D, lluvias en el interior. Marzo está marcado."
+      },
+      "params": {},
+      "file": "plates/in-march.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-august",
+      "label": {
+        "en": "August: hurricanes on the South Sea, and rain in the interior.",
+        "es-MX": "Agosto: huracanes en el mar del Sur y lluvias en el interior."
+      },
+      "params": {
+        "month": 8
+      },
+      "file": "plates/in-august.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A table of twelve months and four rows. The higher the coloured block in a month, the worse the wind. A, blue, is the north wind in the gulf, from autumn to spring and worst in March. B, green, is the north-east wind on the South Sea, called papagayo or tehuantepec, from October to May. C, red, is the hurricanes from the south-west, in July and August, with ports still hard to enter until October. D, yellow, is the rain in the interior. In no month are both coasts quite safe.",
+      "es-MX": "Un cuadro de doce meses y cuatro filas. Mientras más alto es el bloque de color en un mes, peor es el viento. A, azul, son los nortes en el golfo, del otoño a la primavera, peores en marzo. B, verde, son los nordestes del mar del Sur, llamados papagayo o tehuantepec, de octubre a mayo. C, rojo, son los huracanes del sudoeste, en julio y agosto, con puertos todavía difíciles hasta octubre. D, amarillo, son las lluvias del interior. En ningún mes son del todo seguras las dos costas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

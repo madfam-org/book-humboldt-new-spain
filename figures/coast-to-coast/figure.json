@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "coast-to-coast",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 224,
+  "parameters": {
+    "where": {
+      "type": "number",
+      "min": -72.5,
+      "max": 84.5,
+      "default": 0,
+      "step": 0.5
+    },
+    "stretch": {
+      "type": "number",
+      "min": 1,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-section",
+      "label": {
+        "en": "From Acapulco to Mexico, A, through four valleys, and from the plain down to Veracruz. Orange is hot, green temperate, blue cold. Heights are drawn a hundred times too large.",
+        "es-MX": "De Acapulco a México, A, por cuatro valles, y del llano hacia abajo a Veracruz. Naranja es caliente, verde templado, azul frío. Las alturas están agrandadas cien veces."
+      },
+      "params": {},
+      "file": "plates/the-section.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-the-valley",
+      "label": {
+        "en": "In the valley of Mescala: 514 metres above the sea, between two crests.",
+        "es-MX": "En el valle de Mescala: 514 metros sobre el mar, entre dos crestas."
+      },
+      "params": {
+        "where": -41
+      },
+      "file": "plates/in-the-valley.svg",
+      "format": "svg"
+    },
+    {
+      "id": "at-xalapa",
+      "label": {
+        "en": "At Xalapa, where the clouds touch the slope.",
+        "es-MX": "En Xalapa, donde las nubes tocan la ladera."
+      },
+      "params": {
+        "where": 62
+      },
+      "file": "plates/at-xalapa.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ten-times",
+      "label": {
+        "en": "The same section with the heights drawn only ten times too large.",
+        "es-MX": "El mismo corte con las alturas agrandadas sólo diez veces."
+      },
+      "params": {
+        "stretch": 10
+      },
+      "file": "plates/ten-times.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-true-shape",
+      "label": {
+        "en": "The true shape: heights and lengths to one scale.",
+        "es-MX": "La forma verdadera: alturas y distancias a la misma escala."
+      },
+      "params": {
+        "stretch": 1
+      },
+      "file": "plates/the-true-shape.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A section through the country from Acapulco, at the left, to Veracruz, at the right, with the city of Mexico, A, between. From the plain the way to Acapulco goes up and down through four valleys, each deeper than the last. The way to Veracruz is level for 56 leagues and then falls steeply past Xalapa. Colours tell the climate: orange is hot, green is temperate, blue is cold. A small traveller can be put anywhere. The heights can be drawn a hundred times too large, as usual, or true, and then the mountains almost vanish. The floors of the valleys, the plain and the lengths of the two roads are from the text; the crests and the places of the valleys along the road are drawn by eye.",
+      "es-MX": "Un corte del país desde Acapulco, a la izquierda, hasta Veracruz, a la derecha, con la ciudad de México, A, en medio. Desde el llano, el camino de Acapulco sube y baja por cuatro valles, cada uno más hondo que el anterior. El de Veracruz es plano durante 56 leguas y luego cae de golpe, pasando por Xalapa. Los colores dicen el clima: naranja es caliente, verde es templado, azul es frío. Se puede poner a una persona en cualquier lugar. Las alturas se pueden dibujar cien veces mayores, como se acostumbra, o verdaderas, y entonces las montañas casi desaparecen. El fondo de los valles, el llano y el largo de los dos caminos vienen del texto; las crestas y el lugar de los valles en el camino se dibujaron a ojo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

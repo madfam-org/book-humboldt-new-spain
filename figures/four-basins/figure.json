@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "four-basins",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/248",
+  "minHeightPx": 409,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "basin": {
+      "type": "number",
+      "min": 1,
+      "max": 4,
+      "default": 2,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "all-four",
+      "label": {
+        "en": "A, Toluca, with maguey; B, Tenochtitlan, with wheat; C, Actopan, with cotton; D, Istla, with sugar cane. Heights in metres.",
+        "es-MX": "A, Toluca, con maguey; B, Tenochtitlan, con trigo; C, Actopan, con algodón; D, Istla, con caña de azúcar. Alturas en metros."
+      },
+      "params": {},
+      "file": "plates/all-four.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Four basins like steps of a stair, each a flat floor with rims, at its height above the sea: Toluca at 2600 metres, Tenochtitlan at 2274, Actopan at 1966 and Istla at 981. On each stands the plant for which the text says it is fit: maguey, wheat, cotton and sugar cane. In the country they do not lie in a row: they surround the city of Mexico.",
+      "es-MX": "Cuatro cuencas como peldaños de una escalera, cada una con su fondo plano y sus bordes, a su altura sobre el mar: Toluca a 2600 metros, Tenochtitlan a 2274, Actopan a 1966 e Istla a 981. En cada una está la planta para la que, según el texto, es buena: maguey, trigo, algodón y caña de azúcar. En el campo no están en fila: rodean la ciudad de México."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

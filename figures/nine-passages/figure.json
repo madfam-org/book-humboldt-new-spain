@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "nine-passages",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/346",
+  "minHeightPx": 527,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "point": {
+      "type": "number",
+      "min": 1,
+      "max": 9,
+      "default": 5,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "panama",
+      "label": {
+        "en": "The nine passages. Panama is the fifth, and the strip below shows its five leagues of land.",
+        "es-MX": "Los nueve pasos. Panamá es el quinto, y la franja de abajo muestra sus cinco leguas de tierra."
+      },
+      "params": {},
+      "file": "plates/panama.svg",
+      "format": "svg"
+    },
+    {
+      "id": "peace-river",
+      "label": {
+        "en": "The first passage: seven leagues between two rivers that flow to different oceans.",
+        "es-MX": "El primer paso: siete leguas entre dos ríos que van a océanos distintos."
+      },
+      "params": {
+        "point": 1
+      },
+      "file": "plates/peace-river.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tehuantepec",
+      "label": {
+        "en": "The third, on the isthmus of Tehuantepec: a canal of six or seven leagues.",
+        "es-MX": "El tercero, en el istmo de Tehuantepec: un canal de seis o siete leguas."
+      },
+      "params": {
+        "point": 3
+      },
+      "file": "plates/tehuantepec.svg",
+      "format": "svg"
+    },
+    {
+      "id": "nicaragua",
+      "label": {
+        "en": "The fourth: only four leagues between the lake of Nicaragua and the South Sea.",
+        "es-MX": "El cuarto: sólo cuatro leguas entre el lago de Nicaragua y el mar del Sur."
+      },
+      "params": {
+        "point": 4
+      },
+      "file": "plates/nicaragua.svg",
+      "format": "svg"
+    },
+    {
+      "id": "cupica",
+      "label": {
+        "en": "The sixth: five or six level leagues between the bay of Cupica and a river that goes to the Atlantic.",
+        "es-MX": "El sexto: cinco o seis leguas llanas entre la bahía de Cupica y un río que va al Atlántico."
+      },
+      "params": {
+        "point": 6
+      },
+      "file": "plates/cupica.svg",
+      "format": "svg"
+    },
+    {
+      "id": "st-george",
+      "label": {
+        "en": "The ninth: 88 leagues of land where a strait had been hoped for.",
+        "es-MX": "El noveno: 88 leguas de tierra donde se esperaba un estrecho."
+      },
+      "params": {
+        "point": 9
+      },
+      "file": "plates/st-george.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map of America with nine numbered marks, from the mountains of Canada to the south of Patagonia. Under the map there is a strip: water comes from both sides, and between lies the land that would have to be crossed at the chosen passage, drawn to one scale, with a stroke for every league. The narrow ones are of four to seven leagues. The ninth, which had been taken for a strait, is of 88. The leagues are those that he gives, and they are not always of the same kind. The coast is made of straight lines between known capes.",
+      "es-MX": "Un mapa de América con nueve marcas numeradas, de las montañas del Canadá al sur de la Patagonia. Debajo del mapa hay una franja: el agua llega por los dos lados, y en medio está la tierra que habría que cruzar en el paso elegido, dibujada a una misma escala, con una raya por cada legua. Los pasos angostos son de cuatro a siete leguas. El noveno, que se había tomado por un estrecho, es de 88. Las leguas son las que él da, y no siempre son de la misma clase. La costa está hecha de rectas entre cabos conocidos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

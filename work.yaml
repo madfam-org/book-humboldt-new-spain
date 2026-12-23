@@ -1,0 +1,20 @@
+slug: new-spain
+title: Political Essay on the Kingdom of New Spain
+subtitle: "Book I: the extent, the shape and the climates of the country"
+primaryLocale: en
+locales: [en, es-MX]
+translations:
+  es-MX: { title: 'Ensayo político sobre el reino de la Nueva España', subtitle: 'Libro primero: la extensión, la forma y los climas del país' }
+contributors:
+  - { name: Alexander von Humboldt, role: author }
+  - { name: John Black, role: translator }
+  - { name: Vicente González Arnao, role: translator }
+contents:
+  - ha-001
+  - ha-002
+  - hc-100
+  - hc-200
+  - hg-001
+  - hc-300
+  - hg-002
+  - hg-003
